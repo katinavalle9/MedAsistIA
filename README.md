@@ -11,16 +11,23 @@
 
 ---
 
-## 📸 Capturas
+### Pantalla principal
 
-_Agrega aquí 2-3 screenshots de la app funcionando (formulario, loading y resultado)._
+La interfaz limpia y minimalista invita al usuario a describir sus síntomas con claridad.
 
-```
-docs/
-├── screenshot-home.png
-├── screenshot-loading.png
-└── screenshot-result.png
-```
+![Pantalla principal](docs/screenshot-home.png)
+
+### Formulario en uso
+
+Validación en tiempo real, contador de caracteres y estados visuales claros.
+
+![Formulario activo](docs/screenshot-form.png)
+
+### Resultado del análisis
+
+La IA devuelve causas posibles, nivel de urgencia con código de color, recomendación principal y consejos inmediatos.
+
+![Resultado del análisis](docs/screenshot-result.png)
 
 ---
 
@@ -38,34 +45,37 @@ docs/
 
 ## 🛠️ Stack Tecnológico
 
-| Tecnología | Uso |
-|------------|-----|
-| **React 18** | Framework UI con hooks (useState) |
-| **Vite** | Build tool y dev server |
-| **Tailwind CSS** | Estilos utility-first |
-| **JavaScript (ES6+)** | Lógica de la aplicación |
-| **Gemini API** | Procesamiento de lenguaje natural |
-| **ESLint** | Linter de código |
-| **Git + GitHub** | Control de versiones |
-| **Vercel** | Hosting y deploy continuo |
+| Tecnología            | Uso                               |
+| --------------------- | --------------------------------- |
+| **React 18**          | Framework UI con hooks (useState) |
+| **Vite**              | Build tool y dev server           |
+| **Tailwind CSS**      | Estilos utility-first             |
+| **JavaScript (ES6+)** | Lógica de la aplicación           |
+| **Gemini API**        | Procesamiento de lenguaje natural |
+| **ESLint**            | Linter de código                  |
+| **Git + GitHub**      | Control de versiones              |
+| **Vercel**            | Hosting y deploy continuo         |
 
 ---
 
 ## 🚀 Cómo correr el proyecto localmente
 
 ### Requisitos previos
+
 - Node.js 18+ y npm
 - Una API key de Google Gemini (gratuita) — [obtén una aquí](https://aistudio.google.com/apikey)
 
 ### Pasos
 
 1. **Clona el repositorio**
+
    ```bash
    git clone https://github.com/tu-usuario/medassist-ai.git
    cd medassist-ai
    ```
 
 2. **Instala las dependencias**
+
    ```bash
    npm install
    ```
@@ -73,16 +83,19 @@ docs/
 3. **Configura tu API key**
 
    Copia el archivo de ejemplo:
+
    ```bash
    cp .env.example .env
    ```
 
    Abre `.env` y reemplaza con tu API key real:
+
    ```
    VITE_GEMINI_API_KEY=AIzaSy-tu-key-aqui
    ```
 
 4. **Inicia el servidor de desarrollo**
+
    ```bash
    npm run dev
    ```
@@ -91,12 +104,12 @@ docs/
 
 ### Scripts disponibles
 
-| Comando | Descripción |
-|---------|-------------|
-| `npm run dev` | Inicia el servidor de desarrollo |
-| `npm run build` | Genera el build de producción |
+| Comando           | Descripción                         |
+| ----------------- | ----------------------------------- |
+| `npm run dev`     | Inicia el servidor de desarrollo    |
+| `npm run build`   | Genera el build de producción       |
 | `npm run preview` | Previsualiza el build de producción |
-| `npm run lint` | Ejecuta ESLint sobre el código |
+| `npm run lint`    | Ejecuta ESLint sobre el código      |
 
 ---
 
@@ -167,8 +180,8 @@ MedAssist AI es una herramienta **informativa** desarrollada con fines educativo
 **Katia Karely Valle Tzab**
 
 - 📧 katinavalle9@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/tu-perfil) _(actualiza con tu URL)_
-- 🐙 [GitHub](https://github.com/tu-usuario) _(actualiza con tu URL)_
+- 💼 [LinkedIn] www.linkedin.com/in/katia-karely-valle-tzab-
+- 🐙 [GitHub] https://github.com/katinavalle9
 
 ---
 
